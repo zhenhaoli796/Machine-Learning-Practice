@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.venv/
+env/
+.DS_Store
+.ipynb_checkpoints/
+# Large data and model files
+ML_day2/手写数字识别.csv
+ML_day2/my_model/手写数字识别.pkl
+*.pkl
